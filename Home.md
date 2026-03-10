@@ -5,11 +5,11 @@ Welcome to the comprehensive documentation for the Employee Similarity Search Sy
 ## 📚 Documentation Structure
 
 ### Core Documentation
-- **[README.md](../README.md)** - Main project overview, quick start, and installation guide
-- **[Concepts](../docs/concepts.md)** - Deep dive into vector embeddings, similarity search, and ChromaDB architecture
-- **[Code Structure](../docs/code-structure.md)** - Detailed code architecture and implementation breakdown
-- **[Examples](../wiki/examples.md)** - Practical usage examples, tutorials, and customization patterns
-- **[API Reference](../wiki/api-reference.md)** - Complete API documentation, integration patterns, and testing framework
+- **[README.md](https://github.com/udit-asopa/similarity_search_chromadb/blob/main/docs/README.md)** - Main project overview, quick start, and installation guide
+- **[Concepts](https://github.com/udit-asopa/similarity_search_chromadb/blob/main/docs/concepts.md)** - Deep dive into vector embeddings, similarity search, and ChromaDB architecture
+- **[Code Structure](https://github.com/udit-asopa/similarity_search_chromadb/blob/main/docs/code-structure.md)** - Detailed code architecture and implementation breakdown
+- **[Examples](https://github.com/udit-asopa/similarity_search_chromadb/blob/main/docs/examples.md)** - Practical usage examples, tutorials, and customization patterns
+- **[API Reference](https://github.com/udit-asopa/similarity_search_chromadb/blob/main/docs/api-reference.md)** - Complete API documentation, integration patterns, and testing framework
 
 ## 🎯 Quick Navigation
 
