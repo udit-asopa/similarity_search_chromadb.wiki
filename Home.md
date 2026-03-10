@@ -6,40 +6,40 @@ Welcome to the comprehensive documentation for the Employee Similarity Search Sy
 
 ### Core Documentation
 - **[README.md](../README.md)** - Main project overview, quick start, and installation guide
-- **[Concepts](concepts.md)** - Deep dive into vector embeddings, similarity search, and ChromaDB architecture
-- **[Code Structure](code-structure.md)** - Detailed code architecture and implementation breakdown
-- **[Examples](examples.md)** - Practical usage examples, tutorials, and customization patterns
-- **[API Reference](api-reference.md)** - Complete API documentation, integration patterns, and testing framework
+- **[Concepts](../docs/concepts.md)** - Deep dive into vector embeddings, similarity search, and ChromaDB architecture
+- **[Code Structure](../docs/code-structure.md)** - Detailed code architecture and implementation breakdown
+- **[Examples](../wiki/examples.md)** - Practical usage examples, tutorials, and customization patterns
+- **[API Reference](../wiki/api-reference.md)** - Complete API documentation, integration patterns, and testing framework
 
 ## 🎯 Quick Navigation
 
 ### Getting Started
-1. **New to Vector Databases?** → Start with [Core Concepts](concepts.md)
-2. **Want to Run the Code?** → Check [README.md](../README.md) Quick Start
-3. **Need Examples?** → Browse [Usage Examples](examples.md)
-4. **Building Production Apps?** → See [API Reference](api-reference.md)
+1. **New to Vector Databases?** → Start with [Core Concepts](https://github.com/udit-asopa/similarity_search_chromadb/blob/main/docs/concepts.md)
+2. **Want to Run the Code?** → Check [README.md](https://github.com/udit-asopa/similarity_search_chromadb/blob/main/README.md) Quick Start
+3. **Need Examples?** → Browse [Usage Examples](https://github.com/udit-asopa/similarity_search_chromadb/blob/main/docs/examples.md)
+4. **Building Production Apps?** → See [API Reference](https://github.com/udit-asopa/similarity_search_chromadb/blob/main/docs/api-reference.md)
 
 ### By Role
 
 #### **Developers** 👨‍💻
-- [Code Structure](code-structure.md) - Architecture overview
-- [Examples](examples.md) - Implementation patterns
-- [API Reference](api-reference.md) - Integration guides
+- [Code Structure](https://github.com/udit-asopa/similarity_search_chromadb/tree/main/docs/code-structure.md) - Architecture overview
+- [Examples](https://github.com/udit-asopa/similarity_search_chromadb/blob/main/docs/examples.md) - Implementation patterns
+- [API Reference](https://github.com/udit-asopa/similarity_search_chromadb/blob/main/docs/api-reference.md) - Integration guides
 
 #### **Data Scientists** 📊
-- [Concepts](concepts.md) - Embedding theory and similarity metrics
-- [Examples](examples.md) - Advanced search patterns
-- [API Reference](api-reference.md) - Custom embedding functions
+- [Concepts](https://github.com/udit-asopa/similarity_search_chromadb/blob/main/docs/concepts.md) - Embedding theory and similarity metrics
+- [Examples](https://github.com/udit-asopa/similarity_search_chromadb/blob/main/docs/examples.md) - Advanced search patterns
+- [API Reference](https://github.com/udit-asopa/similarity_search_chromadb/blob/main/docs/api-reference.md) - Custom embedding functions
 
 #### **DevOps Engineers** ⚙️
-- [API Reference](api-reference.md) - Production deployment
-- [Examples](examples.md) - Performance optimization
-- [README.md](../README.md) - Environment setup
+- [API Reference](https://github.com/udit-asopa/similarity_search_chromadb/blob/main/docs/api-reference.md) - Production deployment
+- [Examples](https://github.com/udit-asopa/similarity_search_chromadb/blob/main/docs/examples.md) - Performance optimization
+- [README.md](https://github.com/udit-asopa/similarity_search_chromadb/blob/main/README.md) - Environment setup
 
 #### **Product Managers** 📋
-- [README.md](../README.md) - Feature overview
-- [Concepts](concepts.md) - Use cases and applications
-- [Examples](examples.md) - Business scenarios
+- [README.md](https://github.com/udit-asopa/similarity_search_chromadb/blob/main/README.md) - Feature overview
+- [Concepts](https://github.com/udit-asopa/similarity_search_chromadb/blob/main/docs/concepts.md) - Use cases and applications
+- [Examples](https://github.com/udit-asopa/similarity_search_chromadb/blob/main/docs/examples.md) - Business scenarios
 
 ## 🔍 Key Features Covered
 
@@ -74,18 +74,18 @@ Welcome to the comprehensive documentation for the Employee Similarity Search Sy
 ## 📖 Learning Path
 
 ### Beginner (New to Vector Search)
-1. **[Core Concepts](concepts.md)** - Understanding vector embeddings
-2. **[README.md](../README.md)** - Setting up and running the basic example
-3. **[Examples](examples.md)** - Basic usage patterns
+1. **[Core Concepts](https://github.com/udit-asopa/similarity_search_chromadb/blob/main/docs/concepts.md)** - Understanding vector embeddings
+2. **[README.md](https://github.com/udit-asopa/similarity_search_chromadb/blob/main/docs/README.md)** - Setting up and running the basic example
+3. **[Examples](https://github.com/udit-asopa/similarity_search_chromadb/blob/main/docs/examples.md)** - Basic usage patterns
 
 ### Intermediate (Some Experience)
-1. **[Code Structure](code-structure.md)** - Understanding the architecture
-2. **[Examples](examples.md)** - Advanced search patterns and customization
-3. **[API Reference](api-reference.md)** - Integration patterns
+1. **[Code Structure](https://github.com/udit-asopa/similarity_search_chromadb/blob/main/docs/code-structure.md)** - Understanding the architecture
+2. **[Examples](https://github.com/udit-asopa/similarity_search_chromadb/blob/main/docs/examples.md)** - Advanced search patterns and customization
+3. **[API Reference](https://github.com/udit-asopa/similarity_search_chromadb/blob/main/docs/api-reference.md)** - Integration patterns
 
 ### Advanced (Production Ready)
-1. **[API Reference](api-reference.md)** - Production deployment and monitoring
-2. **[Examples](examples.md)** - Performance optimization and scaling
+1. **[API Reference](https://github.com/udit-asopa/similarity_search_chromadb/blob/main/docs/api-reference.md)** - Production deployment and monitoring
+2. **[Examples](https://github.com/udit-asopa/similarity_search_chromadb/blob/main/docs/examples.md)** - Performance optimization and scaling
 3. **Custom Development** - Extending the system for specific needs
 
 ## 🎓 Educational Value
@@ -246,6 +246,7 @@ Welcome to the comprehensive documentation for the Employee Similarity Search sy
 - **[Development Setup](developer-guide.md#development-setup)** - Environment and tools
 - **[Architecture Overview](developer-guide.md#architecture-overview)** - System design
 - **[Customization Guide](developer-guide.md#customization-guide)** - Extend functionality
+- **[Testing Guide](testing-guide.md)** - Comprehensive test suite and strategy
 - **[Testing & Debugging](developer-guide.md#testing)** - Quality assurance
 - **[Deployment](developer-guide.md#deployment)** - Production deployment
 
