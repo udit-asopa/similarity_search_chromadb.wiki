@@ -5,7 +5,7 @@ Welcome to the comprehensive documentation for the Employee Similarity Search Sy
 ## 📚 Documentation Structure
 
 ### Core Documentation
-- **[README.md](https://github.com/udit-asopa/similarity_search_chromadb/blob/main/docs/README.md)** - Main project overview, quick start, and installation guide
+- **[README.md](https://github.com/udit-asopa/similarity_search_chromadb/blob/main/README.md)** - Main project overview, quick start, and installation guide
 - **[Concepts](https://github.com/udit-asopa/similarity_search_chromadb/blob/main/docs/concepts.md)** - Deep dive into vector embeddings, similarity search, and ChromaDB architecture
 - **[Code Structure](https://github.com/udit-asopa/similarity_search_chromadb/blob/main/docs/code-structure.md)** - Detailed code architecture and implementation breakdown
 - **[Examples](https://github.com/udit-asopa/similarity_search_chromadb/blob/main/docs/examples.md)** - Practical usage examples, tutorials, and customization patterns
@@ -75,7 +75,7 @@ Welcome to the comprehensive documentation for the Employee Similarity Search Sy
 
 ### Beginner (New to Vector Search)
 1. **[Core Concepts](https://github.com/udit-asopa/similarity_search_chromadb/blob/main/docs/concepts.md)** - Understanding vector embeddings
-2. **[README.md](https://github.com/udit-asopa/similarity_search_chromadb/blob/main/docs/README.md)** - Setting up and running the basic example
+2. **[README.md](https://github.com/udit-asopa/similarity_search_chromadb/blob/main/README.md)** - Setting up and running the basic example
 3. **[Examples](https://github.com/udit-asopa/similarity_search_chromadb/blob/main/docs/examples.md)** - Basic usage patterns
 
 ### Intermediate (Some Experience)
